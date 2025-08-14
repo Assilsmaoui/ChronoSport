@@ -1,0 +1,731 @@
+<!doctype html>
+<html lang="en">
+
+
+<!-- Mirrored from creatantech.com/demos/codervent/rocker/vertical/index by HTTrack Website Copier/3.x [XR&CO'2014], Fri, 12 Aug 2022 09:34:19 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head>
+	<!-- Required meta tags -->
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="csrf-token" content="{{ csrf_token() }}">
+	<!--favicon-->
+	<link href="{{URL::asset('img/logoentete.png')}}" rel="icon" type="image/png">
+	<!--plugins-->
+	    <link href="{{asset('admin/assets/plugins/vectormap/jquery-jvectormap-2.0.2.css')}}" rel="stylesheet"/>
+	<link href="{{asset('admin/assets/plugins/simplebar/css/simplebar.css')}}" rel="stylesheet" />
+	<link href="{{asset('admin/assets/plugins/perfect-scrollbar/css/perfect-scrollbar.css')}}" rel="stylesheet" />
+	<link href="{{asset('admin/assets/plugins/metismenu/css/metisMenu.min.css')}}" rel="stylesheet" />
+	<!-- loader-->
+	<link href="{{asset('admin/assets/css/pace.min.css')}}" rel="stylesheet" />
+	<script src="{{asset('admin/assets/js/pace.min.js')}}"></script>
+	<!-- Bootstrap CSS -->
+	<link href="{{asset('admin/assets/css/bootstrap.min.css')}}" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&amp;display=swap" rel="stylesheet">
+	<link href="{{asset('admin/assets/css/app.css')}}" rel="stylesheet">
+	<link href="{{asset('admin/assets/css/icons.css')}}" rel="stylesheet">
+
+    <!-- Theme Style CSS -->
+    <link rel="stylesheet" href="{{asset('admin/assets/css/dark-theme.css')}}" />
+    <link rel="stylesheet" href="{{asset('admin/assets/css/semi-dark.css')}}" />
+    <link rel="stylesheet" href="{{asset('admin/assets/css/header-colors.css')}}" />
+    <link rel="icon" href="{{asset('admin/assets/images/favicon-32x32.png" type="image/png')}}" />
+	<!--plugins-->
+
+        <title>ChronoSports-Tunisie</title>
+</head>
+
+<body>
+
+	<!--wrapper-->
+	<div class="wrapper">
+
+		<!--start header -->
+		<!--start header -->
+        <header>
+            <div class="topbar d-flex align-items-center">
+                <nav class="navbar navbar-expand">
+                    <div class="mobile-toggle-menu"><i class='bx bx-menu'></i>
+                    </div>
+                    <div class="search-bar flex-grow-1">
+                        <div class="position-relative search-bar-box">
+                            <input type="text" class="form-control search-control" placeholder="Type to search..."> <span class="position-absolute top-50 search-show translate-middle-y"><i class='bx bx-search'></i></span>
+                            <span class="position-absolute top-50 search-close translate-middle-y"><i class='bx bx-x'></i></span>
+                        </div>
+                    </div>
+                    <div class="top-menu ms-auto">
+                        <ul class="navbar-nav align-items-center">
+                            <li class="nav-item mobile-search-icon">
+                                <a class="nav-link" href="#">   <i class='bx bx-search'></i>
+                                </a>
+                            </li>
+                            <li class="nav-item dropdown dropdown-large">
+                                </a>
+                                <div class="dropdown-menu dropdown-menu-end">
+                                    <div class="row row-cols-3 g-3 p-3">
+                                       
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="nav-item dropdown dropdown-large">
+                                </a>
+                                <div class="dropdown-menu dropdown-menu-end">
+                                   
+                                    <div class="header-notifications-list">
+                                        <a class="dropdown-item" href="javascript:;">
+                                            <div class="d-flex align-items-center">
+                                                <div class="notify bg-light-primary text-primary"><i class="bx bx-group"></i>
+                                                </div>
+                                                <div class="flex-grow-1">
+                                                    <h6 class="msg-name">New Customers<span class="msg-time float-end">14 Sec
+                                                ago</span></h6>
+                                                    <p class="msg-info">5 new user registered</p>
+                                                </div>
+                                            </div>
+                                        </a>
+                                        <a class="dropdown-item" href="javascript:;">
+                                            <div class="d-flex align-items-center">
+                                                <div class="notify bg-light-danger text-danger"><i class="bx bx-cart-alt"></i>
+                                                </div>
+                                                <div class="flex-grow-1">
+                                                    <h6 class="msg-name">New Orders <span class="msg-time float-end">2 min
+                                                ago</span></h6>
+                                                    <p class="msg-info">You have recived new orders</p>
+                                                </div>
+                                            </div>
+                                        </a>
+                                        <a class="dropdown-item" href="javascript:;">
+                                            <div class="d-flex align-items-center">
+                                                <div class="notify bg-light-success text-success"><i class="bx bx-file"></i>
+                                                </div>
+                                                <div class="flex-grow-1">
+                                                    <h6 class="msg-name">24 PDF File<span class="msg-time float-end">19 min
+                                                ago</span></h6>
+                                                    <p class="msg-info">The pdf files generated</p>
+                                                </div>
+                                            </div>
+                                        </a>
+                                        <a class="dropdown-item" href="javascript:;">
+                                            <div class="d-flex align-items-center">
+                                                <div class="notify bg-light-warning text-warning"><i class="bx bx-send"></i>
+                                                </div>
+                                                <div class="flex-grow-1">
+                                                    <h6 class="msg-name">Time Response <span class="msg-time float-end">28 min
+                                                ago</span></h6>
+                                                    <p class="msg-info">5.1 min avarage time response</p>
+                                                </div>
+                                            </div>
+                                        </a>
+                                        <a class="dropdown-item" href="javascript:;">
+                                            <div class="d-flex align-items-center">
+                                                <div class="notify bg-light-info text-info"><i class="bx bx-home-circle"></i>
+                                                </div>
+                                                <div class="flex-grow-1">
+                                                    <h6 class="msg-name">New Product Approved <span
+                                                class="msg-time float-end">2 hrs ago</span></h6>
+                                                    <p class="msg-info">Your new product has approved</p>
+                                                </div>
+                                            </div>
+                                        </a>
+                                        <a class="dropdown-item" href="javascript:;">
+                                            <div class="d-flex align-items-center">
+                                                <div class="notify bg-light-danger text-danger"><i class="bx bx-message-detail"></i>
+                                                </div>
+                                                <div class="flex-grow-1">
+                                                    <h6 class="msg-name">New Comments <span class="msg-time float-end">4 hrs
+                                                ago</span></h6>
+                                                    <p class="msg-info">New customer comments recived</p>
+                                                </div>
+                                            </div>
+                                        </a>
+                                        <a class="dropdown-item" href="javascript:;">
+                                            <div class="d-flex align-items-center">
+                                                <div class="notify bg-light-success text-success"><i class='bx bx-check-square'></i>
+                                                </div>
+                                                <div class="flex-grow-1">
+                                                    <h6 class="msg-name">Your item is shipped <span class="msg-time float-end">5 hrs
+                                                ago</span></h6>
+                                                    <p class="msg-info">Successfully shipped your item</p>
+                                                </div>
+                                            </div>
+                                        </a>
+                                        <a class="dropdown-item" href="javascript:;">
+                                            <div class="d-flex align-items-center">
+                                                <div class="notify bg-light-primary text-primary"><i class='bx bx-user-pin'></i>
+                                                </div>
+                                                <div class="flex-grow-1">
+                                                    <h6 class="msg-name">New 24 authors<span class="msg-time float-end">1 day
+                                                ago</span></h6>
+                                                    <p class="msg-info">24 new authors joined last week</p>
+                                                </div>
+                                            </div>
+                                        </a>
+                                        <a class="dropdown-item" href="javascript:;">
+                                            <div class="d-flex align-items-center">
+                                                <div class="notify bg-light-warning text-warning"><i class='bx bx-door-open'></i>
+                                                </div>
+                                                <div class="flex-grow-1">
+                                                    <h6 class="msg-name">Defense Alerts <span class="msg-time float-end">2 weeks
+                                                ago</span></h6>
+                                                    <p class="msg-info">45% less alerts last 4 weeks</p>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <a href="javascript:;">
+                                        <div class="text-center msg-footer">View All Notifications</div>
+                                    </a>
+                                </div>
+                            </li>
+                            <li class="nav-item dropdown dropdown-large">
+                               
+                                </a>
+                                <div class="dropdown-menu dropdown-menu-end">
+                                    <a href="javascript:;">
+                                        <div class="msg-header">
+                                            <p class="msg-header-title">Messages</p>
+                                            <p class="msg-header-clear ms-auto">Marks all as read</p>
+                                        </div>
+                                    </a>
+                                    <div class="header-message-list">
+                                        <a class="dropdown-item" href="javascript:;">
+                                            <div class="d-flex align-items-center">
+                                                <div class="user-online">
+                                                    <img src="assets/images/avatars/avatar-1.png" class="msg-avatar" alt="user avatar">
+                                                </div>
+                                                <div class="flex-grow-1">
+                                                    <h6 class="msg-name">Daisy Anderson <span class="msg-time float-end">5 sec
+                                                ago</span></h6>
+                                                    <p class="msg-info">The standard chunk of lorem</p>
+                                                </div>
+                                            </div>
+                                        </a>
+                                        <a class="dropdown-item" href="javascript:;">
+                                            <div class="d-flex align-items-center">
+                                                <div class="user-online">
+                                                    <img src="assets/images/avatars/avatar-2.png" class="msg-avatar" alt="user avatar">
+                                                </div>
+                                                <div class="flex-grow-1">
+                                                    <h6 class="msg-name">Althea Cabardo <span class="msg-time float-end">14
+                                                sec ago</span></h6>
+                                                    <p class="msg-info">Many desktop publishing packages</p>
+                                                </div>
+                                            </div>
+                                        </a>
+                                        <a class="dropdown-item" href="javascript:;">
+                                            <div class="d-flex align-items-center">
+                                                <div class="user-online">
+                                                    <img src="assets/images/avatars/avatar-3.png" class="msg-avatar" alt="user avatar">
+                                                </div>
+                                                <div class="flex-grow-1">
+                                                    <h6 class="msg-name">Oscar Garner <span class="msg-time float-end">8 min
+                                                ago</span></h6>
+                                                    <p class="msg-info">Various versions have evolved over</p>
+                                                </div>
+                                            </div>
+                                        </a>
+                                        <a class="dropdown-item" href="javascript:;">
+                                            <div class="d-flex align-items-center">
+                                                <div class="user-online">
+                                                    <img src="assets/images/avatars/avatar-4.png" class="msg-avatar" alt="user avatar">
+                                                </div>
+                                                <div class="flex-grow-1">
+                                                    <h6 class="msg-name">Katherine Pechon <span class="msg-time float-end">15
+                                                min ago</span></h6>
+                                                    <p class="msg-info">Making this the first true generator</p>
+                                                </div>
+                                            </div>
+                                        </a>
+                                        <a class="dropdown-item" href="javascript:;">
+                                            <div class="d-flex align-items-center">
+                                                <div class="user-online">
+                                                    <img src="assets/images/avatars/avatar-5.png" class="msg-avatar" alt="user avatar">
+                                                </div>
+                                                <div class="flex-grow-1">
+                                                    <h6 class="msg-name">Amelia Doe <span class="msg-time float-end">22 min
+                                                ago</span></h6>
+                                                    <p class="msg-info">Duis aute irure dolor in reprehenderit</p>
+                                                </div>
+                                            </div>
+                                        </a>
+                                        <a class="dropdown-item" href="javascript:;">
+                                            <div class="d-flex align-items-center">
+                                                <div class="user-online">
+                                                    <img src="assets/images/avatars/avatar-6.png" class="msg-avatar" alt="user avatar">
+                                                </div>
+                                                <div class="flex-grow-1">
+                                                    <h6 class="msg-name">Cristina Jhons <span class="msg-time float-end">2 hrs
+                                                ago</span></h6>
+                                                    <p class="msg-info">The passage is attributed to an unknown</p>
+                                                </div>
+                                            </div>
+                                        </a>
+                                        <a class="dropdown-item" href="javascript:;">
+                                            <div class="d-flex align-items-center">
+                                                <div class="user-online">
+                                                    <img src="assets/images/avatars/avatar-7.png" class="msg-avatar" alt="user avatar">
+                                                </div>
+                                                <div class="flex-grow-1">
+                                                    <h6 class="msg-name">James Caviness <span class="msg-time float-end">4 hrs
+                                                ago</span></h6>
+                                                    <p class="msg-info">The point of using Lorem</p>
+                                                </div>
+                                            </div>
+                                        </a>
+                                        <a class="dropdown-item" href="javascript:;">
+                                            <div class="d-flex align-items-center">
+                                                <div class="user-online">
+                                                    <img src="assets/images/avatars/avatar-8.png" class="msg-avatar" alt="user avatar">
+                                                </div>
+                                                <div class="flex-grow-1">
+                                                    <h6 class="msg-name">Peter Costanzo <span class="msg-time float-end">6 hrs
+                                                ago</span></h6>
+                                                    <p class="msg-info">It was popularised in the 1960s</p>
+                                                </div>
+                                            </div>
+                                        </a>
+                                        <a class="dropdown-item" href="javascript:;">
+                                            <div class="d-flex align-items-center">
+                                                <div class="user-online">
+                                                    <img src="assets/images/avatars/avatar-9.png" class="msg-avatar" alt="user avatar">
+                                                </div>
+                                                <div class="flex-grow-1">
+                                                    <h6 class="msg-name">David Buckley <span class="msg-time float-end">2 hrs
+                                                ago</span></h6>
+                                                    <p class="msg-info">Various versions have evolved over</p>
+                                                </div>
+                                            </div>
+                                        </a>
+                                        <a class="dropdown-item" href="javascript:;">
+                                            <div class="d-flex align-items-center">
+                                                <div class="user-online">
+                                                    <img src="assets/images/avatars/avatar-10.png" class="msg-avatar" alt="user avatar">
+                                                </div>
+                                                <div class="flex-grow-1">
+                                                    <h6 class="msg-name">Thomas Wheeler <span class="msg-time float-end">2 days
+                                                ago</span></h6>
+                                                    <p class="msg-info">If you are going to use a passage</p>
+                                                </div>
+                                            </div>
+                                        </a>
+                                        <a class="dropdown-item" href="javascript:;">
+                                            <div class="d-flex align-items-center">
+                                                <div class="user-online">
+                                                    <img src="assets/images/avatars/avatar-11.png" class="msg-avatar" alt="user avatar">
+                                                </div>
+                                                <div class="flex-grow-1">
+                                                    <h6 class="msg-name">Johnny Seitz <span class="msg-time float-end">5 days
+                                                ago</span></h6>
+                                                    <p class="msg-info">All the Lorem Ipsum generators</p>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <a href="javascript:;">
+                                        <div class="text-center msg-footer">View All Messages</div>
+                                    </a>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="user-box dropdown">
+                        <a class="d-flex align-items-center nav-link dropdown-toggle dropdown-toggle-nocaret" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            <img src="{{ Auth::check() && Auth::user()->photo ? Storage::url(Auth::user()->photo) : asset('admin/assets/images/avatars/avatar-2.png') }}" class="user-img" alt="user avatar">
+
+                            <div class="user-info ps-3">
+                                <p class="user-name mb-0">{{ Auth::check() ? Auth::user()->nom . ' ' . Auth::user()->prenom : 'Guest' }}</p>
+                                <p class="designattion mb-0">{{ Auth::check() ? Auth::user()->role : 'Visitor' }}</p>
+                            </div>
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li><a class="dropdown-item" href="{{ route('admin.home') }}"><i class='bx bx-home-circle'></i><span>Dashboard</span></a>
+                            </li>
+                            <li><a class="dropdown-item" href="{{ route('admin.profile') }}"><i class="bx bx-user"></i><span>Profile</span></a>
+                            </li>
+                            <li>
+                                <div class="dropdown-divider mb-0"></div>
+                            </li>
+                            <li>
+                                <form action="{{ route('logout') }}" method="POST" style="display: inline;">
+                                    @csrf
+                                    <button type="submit" class="dropdown-item" style="border: none; background: none; width: 100%; text-align: left;">
+                                        <i class='bx bx-log-out-circle'></i><span>Logout</span>
+                                    </button>
+                                </form>
+                            </li>
+                        </ul>
+                    </div>
+                </nav>
+            </div>
+        </header>
+
+
+
+        <main class="container">
+            @yield('content')
+        </main>
+
+
+
+
+
+
+        <!--end header -->		<!--end header -->
+		<!--navigation-->
+		<!--sidebar wrapper -->
+<div class="sidebar-wrapper" data-simplebar="true">
+            <div class="sidebar-header">
+                <div>
+                    <img src="{{asset('img/logo.png')}}" alt="Logo" width="50px">
+                </div>
+                <div>
+                    <h4 class="logo-text">ChronoSports</h4>
+                </div>
+                <div class="toggle-icon ms-auto"><i class='bx bx-arrow-to-left'></i>
+                </div>
+            </div>
+            <!--navigation-->
+            <ul class="metismenu" id="menu">
+    <li>
+        <a href="{{ route('admin.home') }}">
+            <div class="parent-icon"><i class='bx bx-home'></i></div>
+            <div class="menu-title">Dashboard</div>
+        </a>
+    </li>
+
+    <li class="menu-label">Gestion</li>
+    <li>
+        <a href="javascript:;" class="has-arrow">
+            <div class="parent-icon"><i class='bx bx-calendar'></i></div>
+            <div class="menu-title">Événements</div>
+        </a>
+        <ul>
+            <li><a href="{{ route('admin.event.index') }}"><i class="bx bx-list-ul"></i> Liste des Événements</a></li>
+            <li><a href="{{ route('admin.event.create') }}"><i class="bx bx-plus-circle"></i> Créer un Événement</a></li>
+        </ul>
+    </li>
+
+    <li>
+        <a href="{{ route('admin.inscriptions.index') }}">
+            <div class="parent-icon"><i class='bx bx-user-plus'></i></div>
+            <div class="menu-title">Toutes les Inscriptions</div>
+        </a>
+    </li>
+
+    <li class="menu-label">Outils Généraux</li>
+    <li>
+        <a href="javascript:;" class="has-arrow">
+            <div class="parent-icon">
+                <i class="bx bx-id-card"></i>
+            </div>
+            <div class="menu-title">Dossards</div>
+        </a>
+        <ul>
+            <li><a href="{{ route('admin.dossards.index') }}"><i class="bx bx-detail"></i> Conception des Dossards</a></li>
+        </ul>
+    </li>
+
+    <li class="menu-label">Arbitrage</li>
+    <li>
+        <a href="javascript:;" class="has-arrow">
+            <div class="parent-icon"><i class='bx bx-user-check'></i></div>
+            <div class="menu-title">Arbitre</div>
+        </a>
+        <ul>
+            <li>
+                <a href="{{ route('admin.arbitre.index') }}">
+                    <i class="bx bx-right-arrow-alt"></i>liste des Arbitres
+                </a>
+            </li>
+            <li>
+                <a href="{{ route('admin.arbitre.create') }}">
+                    <i class="bx bx-right-arrow-alt"></i>ajoute run Arbitre
+                </a>
+            </li>
+                    <li><a href="{{ route('admin.arbitre.assign') }}"><i class="bx bx-transfer"></i> Assigne un Arbitre </a></li>
+
+        </ul>
+    </li>
+
+    @if(auth()->user()->role === 'admin')
+    <li>
+        <a href="javascript:;" class="has-arrow">
+            <div class="parent-icon"><i class='bx bx-user'></i></div>
+            <div class="menu-title">Organisateurs</div>
+        </a>
+        <ul>
+            <li>
+                <a href="{{ route('organisateur.org.index') }}">
+                    <i class="bx bx-list-ul"></i>Liste des Organisateurs
+                </a>
+            </li>
+            <li>
+                <a href="{{ route('organisateur.org.create') }}">
+                    <i class="bx bx-user-plus"></i>Ajouter un Organisateur
+                </a>
+            </li>
+        </ul>
+    </li>
+    @endif
+
+    @if(isset($event))
+    <!-- En-tête de l'événement sélectionné -->
+    <li class="menu-label">Événement : {{ $event->nom }}</li>
+
+    <li>
+        <a href="{{ route('admin.template', $event->id) }}">
+            <div class="parent-icon"><i class='bx bx-home'></i></div>
+            <div class="menu-title">Tableau de Bord</div>
+        </a>
+    </li>
+
+    <li>
+        <a href="javascript:;" class="has-arrow">
+            <div class="parent-icon"><i class='bx bx-run'></i></div>
+            <div class="menu-title">Épreuves</div>
+        </a>
+        <ul>
+            <li>
+                <a href="{{ route('events.epreuves.index', $event->id) }}">
+                    <i class="bx bx-list-ul"></i>Liste des Épreuves
+                </a>
+            </li>
+            <li>
+                <a href="{{ route('events.epreuves.create', $event->id) }}">
+                    <i class="bx bx-plus-circle"></i>Ajouter Épreuve
+                </a>
+            </li>
+        </ul>
+    </li>
+
+    <li>
+        <a href="javascript:;" class="has-arrow">
+            <div class="parent-icon"><i class='bx bx-pen'></i></div>
+            <div class="menu-title">Inscriptions</div>
+        </a>
+        <ul>
+            <li>
+                <a href="{{ route('admin.inscriptions.event', $event->id) }}">
+                    <i class="bx bx-list-ul"></i>Liste des Inscriptions
+                </a>
+            </li>
+            <li>
+                <a href="{{ route('admin.inscriptions.create-for-event', $event->id) }}">
+                    <i class="bx bx-plus-circle"></i>Nouvelle Inscription
+                </a>
+            </li>
+        </ul>
+    </li>
+
+    <li>
+        <a href="javascript:;" class="has-arrow">
+            <div class="parent-icon"><i class='bx bx-building-house'></i></div>
+            <div class="menu-title">Sponsors</div>
+        </a>
+        <ul>
+            <li>
+                <a href="{{ route('events.sponsors.index', $event->id) }}">
+                    <i class="bx bx-list-ul"></i>Liste des Sponsors
+                </a>
+            </li>
+            <li>
+                <a href="{{ route('events.sponsors.create', $event->id) }}">
+                    <i class="bx bx-plus-circle"></i>Ajouter Sponsor
+                </a>
+            </li>
+        </ul>
+    </li>
+
+ 
+
+    <li>
+        <a href="javascript:;" class="has-arrow">
+            <div class="parent-icon"><i class='bx bx-id-card'></i></div>
+            <div class="menu-title">Dossards</div>
+        </a>
+        <ul>
+            <li>
+                <a href="{{ route('admin.dossards.create') }}?event_id={{ $event->id }}">
+                    <i class="bx bx-plus-circle"></i>Générer Dossards
+                </a>
+            </li>
+        </ul>
+    </li>
+       <li>
+        <a href="{{ route('admin.form-config.edit', $event->id) }}">
+            <div class="parent-icon"><i class='bx bx-cog'></i></div>
+            <div class="menu-title">Configuration Formulaire</div>
+        </a>
+    </li>
+    @endif
+
+
+
+    <li class="menu-label">Résultat</li>
+@if(isset($epreuves))
+<li>
+    <a href="javascript:;" class="has-arrow">
+        <div class="parent-icon"><i class='bx bx-bar-chart-alt-2'></i></div>
+        <div class="menu-title">Résultat</div>
+    </a>
+    <ul>
+         @foreach ($epreuves as $epreuve)
+                <li>
+                    <a href="{{ route('resultats.create', ['event' => $epreuve->evenement_id]) }}">
+                        <i class="bx bx-edit"></i> {{ $epreuve->nom }}
+                    </a>
+                </li>
+            @endforeach
+    </ul>
+</li>
+@endif
+
+
+    <li>
+        <a href="javascript:;" class="has-arrow">
+            <div class="parent-icon"><i class='bx bx-upload'></i></div>
+            <div class="menu-title">Import Résultat</div>
+        </a>
+        <ul>
+            <li><a href="ecommerce-products-details.html"><i class="bx bx-file"></i>Import CSV</a></li>
+            <li><a href="ecommerce-add-new-products.html"><i class="bx bx-export"></i>Export Résultat</a></li>
+            <li><a href="ecommerce-add-new-products.html"><i class="bx bx-envelope"></i>Envoyer par e-mail</a></li>
+        </ul>
+    </li>
+
+    <li class="menu-label">Événement</li>
+    @if(isset($event) && isset($epreuves))
+    <li>
+        
+        <ul>
+            @foreach ($epreuves as $epreuve)
+                <li>
+                    <a href="{{ route('inscriptions.index', ['event' => $event->id, 'epreuve' => $epreuve->id]) }}">
+                        <i class="bx bx-user-plus"></i> {{ $epreuve->nom }}
+                    </a>
+                </li>
+            @endforeach
+        </ul>
+    </li>
+    @endif
+
+    <li>
+        
+        <ul>
+            <li><a href="{{ route('admin.concurrents.index') }}"><i class="bx bx-list-ul"></i>Liste des Concurrents</a></li>
+            <li><a href="{{ route('admin.concurrents.create') }}"><i class="bx bx-user-plus"></i>Ajouter Concurrent</a></li>
+        </ul>
+    </li>
+
+
+                </li>
+
+                <!-- Historique des modifications (pour organisateurs et admins) -->
+                @if(auth()->user()->role === 'admin' || auth()->user()->role === 'organisateur')
+                <li>
+                    <a href="{{ route('admin.modification-history.index') }}">
+                        <div class="parent-icon"><i class='bx bx-history'></i></div>
+                        <div class="menu-title">Historique</div>
+                    </a>
+                </li>
+                @endif
+
+
+
+
+
+
+
+
+            </ul>
+            <!--end navigation-->
+        </div>
+
+        @yield('contenu')
+
+
+
+		<!--Start Back To Top Button--> <a href="javaScript:;" class="back-to-top"><i class='bx bxs-up-arrow-alt'></i></a>
+		<!--End Back To Top Button-->
+		<footer class="page-footer">
+			<p class="mb-0">Copyright © 2025. All right reserved.</p>
+		</footer>
+	</div>
+	<!--end wrapper-->
+    <!--start switcher-->
+    <div class="switcher-wrapper">
+        <div class="switcher-btn"> <i class='bx bx-cog bx-spin'></i>
+        </div>
+        <div class="switcher-body">
+            <div class="d-flex align-items-center">
+                <h5 class="mb-0 text-uppercase">Theme Customizer</h5>
+                <button type="button" class="btn-close ms-auto close-switcher" aria-label="Close"></button>
+            </div>
+            <hr/>
+            <h6 class="mb-0">Theme Styles</h6>
+            <hr/>
+            <div class="d-flex align-items-center justify-content-between">
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="flexRadioDefault" id="lightmode" checked>
+                    <label class="form-check-label" for="lightmode">Light</label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="flexRadioDefault" id="darkmode">
+                    <label class="form-check-label" for="darkmode">Dark</label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="flexRadioDefault" id="semidark">
+                    <label class="form-check-label" for="semidark">Semi Dark</label>
+                </div>
+            </div>
+            <hr/>
+            <div class="form-check">
+                <input class="form-check-input" type="radio" id="minimaltheme" name="flexRadioDefault">
+                <label class="form-check-label" for="minimaltheme">Minimal Theme</label>
+            </div>
+            <hr/>
+        </div>
+    </div>
+
+    <!--end switcher-->
+	<!-- Bootstrap JS -->
+	<script src="{{asset('admin/assets/js/bootstrap.bundle.min.js')}}"></script>
+	<!--plugins-->
+	<script src="{{asset('admin/assets/js/jquery.min.js')}}"></script>
+	<script src="{{asset('admin/assets/plugins/simplebar/js/simplebar.min.js')}}"></script>
+	<script src="{{asset('admin/assets/plugins/metismenu/js/metisMenu.min.js')}}"></script>
+	<script src="{{asset('admin/assets/plugins/perfect-scrollbar/js/perfect-scrollbar.js')}}"></script>
+	<!--app JS-->
+	<script src="{{asset('admin/assets/js/app.js')}}"></script>
+	    <script src="{{asset('admin/assets/plugins/vectormap/jquery-jvectormap-2.0.2.min.js')}}"></script>
+    <script src="{{asset('admin/assets/plugins/vectormap/jquery-jvectormap-world-mill-en.js')}}"></script>
+    <script src="{{asset('admin/assets/plugins/chartjs/js/Chart.min.js')}}"></script>
+    <script src="{{asset('admin/assets/plugins/chartjs/js/Chart.extension.js')}}"></script>
+    <script src="{{asset('admin/assets/plugins/jquery.easy-pie-chart/jquery.easypiechart.min.js')}}"></script>
+    <script src="{{asset('admin/assets/js/index.js')}}"></script>
+    <script src="{{asset('admin/assets/js/app.js')}}"></script>
+    <!--app JS-->
+	<script src="{{asset('admin/assets/js/app.js')}}"></script>
+    <script src="{{asset('admin/assets/plugins/datatable/js/jquery.dataTables.min.js')}}"></script>
+    <script src="{{asset('admin/assets/plugins/datatable/js/dataTables.bootstrap5.min.js')}}"></script>
+<script>
+    $(document).ready(function() {
+        $('#example').DataTable();
+      } );
+</script>
+<script>
+    $(document).ready(function() {
+        var table = $('#example2').DataTable( {
+            lengthChange: false,
+            buttons: [ 'copy', 'excel', 'pdf', 'print']
+        } );
+
+        table.buttons().container()
+            .appendTo( '#example2_wrapper .col-md-6:eq(0)' );
+    } );
+</script>
+
+</body>
+
+
+</html>
